@@ -14,7 +14,7 @@ A Codex skill for creating editable Figma Design pages with a local desktop deve
 
 ## 使用
 
-> 用 $figma-local-plugin-design 在这个 Figma 文件里制作 390px 的个人中心页面。复用已有底栏组件，保留可编辑的文字、变体和 Auto Layout，并导出本地 .fig。
+> 用 $figma-local-plugin-design 在这个 Figma 文件里按我的设计规格制作页面。根据需求设置画板尺寸，复用已有组件，保留可编辑图层，并导出本地 .fig。
 
 ## 使用条件
 
