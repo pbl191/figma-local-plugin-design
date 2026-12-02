@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma 桌面原生设计"
+  short_description: "通过本地开发插件制作、复用和导出可编辑的 Figma 设计页面"
+  default_prompt: "用 $figma-local-plugin-design 在 Figma 桌面端制作可编辑的页面，复用文件中已有组件，并导出本地 .fig 副本。"
