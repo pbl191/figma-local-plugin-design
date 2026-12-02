@@ -18,6 +18,22 @@ A Codex skill for creating editable Figma Design pages with a local desktop deve
 
 实际运行需要 Figma 桌面端和目标文件的编辑权限。技能会在目标文件中通过原生 Plugin API 创建图层。这个制作流程不占 Figma Starter 的 MCP 调用次数。[Figma 插件运行机制](https://developers.figma.com/docs/plugins/how-plugins-run/) · [MCP 调用额度](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/)
 
+## 图片案例
+
+**Field Notes** 是一个虚构的移动端手记应用。下面两张图由本地开发插件生成原生 Figma 画板，再从 Figma 桌面端导出。
+
+### 完整页面
+
+390px 逻辑宽度，展示原生文本、周视图 Auto Layout、矢量插画和复用的手记列表组件。
+
+<a href="docs/images/field-notes-page.png"><img src="docs/images/field-notes-page.png" width="320" alt="Field Notes 移动端页面，含每日提示、周进度和最近手记"></a>
+
+### 组件状态
+
+同一个手记行组件的 Default 与 Saved 两个变体，分别显示线框和填充书签。
+
+<a href="docs/images/field-notes-components.png"><img src="docs/images/field-notes-components.png" width="720" alt="Field Notes 手记行组件的默认和已收藏状态对照"></a>
+
 ## 源文件
 
 - [技能入口](skills/figma-local-plugin-design/SKILL.md)包含制作、复用和验收流程。
